@@ -1,0 +1,31 @@
+{
+  "slug": "demo",
+  "path": "/",
+  "template": "waitlist",
+  "status": "preview",
+  "currency": "GBP",
+  "title": "Private demo | Take Two Brothers",
+  "description": "Private demo of the Take Two Brothers landing page system.",
+  "brand": "Take Two Brothers",
+  "badge": "Private demo",
+  "headline": "Landing page",
+  "headlineAccent": "system",
+  "headlineAfter": "",
+  "intro": "This private demo shows the shared form, lead storage and campaign tracking. It is not a live offer.",
+  "benefits": [
+    { "text": "Sign-ups are saved in this independent system." },
+    { "text": "Campaign labels from the link are stored with the visit and the sign-up." },
+    { "text": "UK businesses under £300k are saved and flagged, not discarded." }
+  ],
+  "cta": "Open the demo form",
+  "availability": "Private preview.",
+  "availabilityStrong": "Not the live website.",
+  "formTitle": "Demo waiting-list form",
+  "formIntro": "Use test details only. This form saves the submission in the private admin view.",
+  "submitLabel": "Save demo sign-up",
+  "thankYouTitle": "Thanks. The demo sign-up was saved.",
+  "thankYouMessage": "You can review it in the private admin view.",
+  "thankYouBelowMinimum": "Thanks. The demo sign-up was saved and flagged as under £300k revenue.",
+  "privacyNote": "We’ll use these details to review the demo sign-up.",
+  "showTrialHeader": false
+}
